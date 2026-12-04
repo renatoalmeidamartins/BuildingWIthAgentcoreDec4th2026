@@ -24,3 +24,8 @@
         - Other agentic frameworks 
             - [CrewAI quickstart](https://docs.crewai.com/v1.15.49/en/quickstart)
             - [Building a LangGraph Agent from Scratch](https://towardsdatascience.com/building-a-langgraph-agent-from-scratch/) - just a heads-up that strands (although in the multi-agent approach) also has a [Graph pattern](https://strandsagents.com/docs/user-guide/sdk/multi-agent/graph/)
+            - [LangChain Python integrations](https://docs.langchain.com/oss/python/integrations/providers/overview)
+            - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)
+        - [What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+        - [Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
+        - [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/a2a)
