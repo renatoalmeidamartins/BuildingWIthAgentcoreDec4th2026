@@ -3,7 +3,7 @@ from strands import Agent
 # Bedrock is the default, so no model object is needed.
 agent = Agent()
 agent("What is an agent harness, in one sentence?")
-
+agent("Who are you? A human?")
 # Output model and provider details
 # model ID is gonna come empty due to the lazy initialization (even if we look it up after invoking the agent)
 # the default model varies based on multiple settings (region, account, quotas, ...)
