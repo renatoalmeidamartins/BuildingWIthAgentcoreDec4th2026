@@ -51,3 +51,5 @@
 - [Add observability to your Amazon Bedrock AgentCore resources](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability-configure.html)
 - [Prompt templates for the built-in evaluation metrics](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/prompt-templates-builtin.html)
 - [Amazon Bedrock AgentCore harness is now generally available: Go from idea to production-grade agent in minutes](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-is-now-generally-available-go-from-idea-to-production-grade-agent-in-minutes/)
+- [List of AWS open source MCP servers](https://github.com/awslabs/mcp)
+- [Harnesses in Strands](https://strandsagents.com/docs/user-guide/harness/quickstart/)
