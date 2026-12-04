@@ -2,6 +2,9 @@
 ## Class links
 - [Access to labs and course materials](https://us-east-1.student.classrooms.aws.training/class/ilt%23jDPvUTx6eAcdL6i1MPUjSL)
 
+## Contact details
+- [My linkedin](https://www.linkedin.com/in/renatodealmeidamartins)
+- renatoalmeidamartins@gmail.com
 ## Content links
 - WHat is series:
     - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
