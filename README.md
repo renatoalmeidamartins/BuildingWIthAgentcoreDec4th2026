@@ -20,3 +20,7 @@
     - Some new features since the course material was last updated:
         - [Agents that transact: Introducing Amazon Bedrock AgentCore payments, built with Coinbase and Stripe](https://aws.amazon.com/blogs/machine-learning/agents-that-transact-introducing-amazon-bedrock-agentcore-payments-built-with-coinbase-and-stripe/)
         - [The future of managing agents at scale: AWS Agent Registry now in preview](https://aws.amazon.com/blogs/machine-learning/the-future-of-managing-agents-at-scale-aws-agent-registry-now-in-preview/)
+        - [Get started with Amazon Bedrock AgentCore Runtime direct code deployment](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-get-started-code-deploy.html)
+        - Other agentic frameworks 
+            - [CrewAI quickstart](https://docs.crewai.com/v1.15.49/en/quickstart)
+            - [Building a LangGraph Agent from Scratch](https://towardsdatascience.com/building-a-langgraph-agent-from-scratch/) - just a heads-up that strands (although in the multi-agent approach) also has a [Graph pattern](https://strandsagents.com/docs/user-guide/sdk/multi-agent/graph/)
