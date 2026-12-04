@@ -53,3 +53,4 @@
 - [Amazon Bedrock AgentCore harness is now generally available: Go from idea to production-grade agent in minutes](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-is-now-generally-available-go-from-idea-to-production-grade-agent-in-minutes/)
 - [List of AWS open source MCP servers](https://github.com/awslabs/mcp)
 - [Harnesses in Strands](https://strandsagents.com/docs/user-guide/harness/quickstart/)
+- [Repo with agentcore samples](https://github.com/awslabs/agentcore-samples)
