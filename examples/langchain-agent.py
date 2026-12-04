@@ -19,7 +19,7 @@ print(result)
 
 # it should use a tool here, again check it in the full response
 result = agent.invoke(
-    {"messages": [{"role": "user", "content": "What's the weather in San Francisco?"}]},
+    {"messages": [{"role": "user", "content": "What's the temperature in San Francisco?"}]},
     config=config,
 )
 print (result)

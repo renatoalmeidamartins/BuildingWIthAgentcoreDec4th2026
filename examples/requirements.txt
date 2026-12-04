@@ -1,2 +1,3 @@
 strands-agents
 langchaing-aws
+langchain

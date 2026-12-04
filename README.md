@@ -36,3 +36,8 @@
 - [What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
 - [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/a2a)
+- Agentcore memory
+    - [Get started with AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-get-started.html)
+    - [Prompts for the long-term memory strategies](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/built-in-strategies.html)
+    - [Fine-grained access control for Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-gateway-fgac.html)
+- [Strands hooks](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/built-in-strategies.html)
